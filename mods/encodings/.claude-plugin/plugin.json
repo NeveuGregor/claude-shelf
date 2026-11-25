@@ -1,0 +1,6 @@
+{
+  "name": "encodings-mod",
+  "version": "0.3.0",
+  "description": "Converts ISO-8859-1 files to UTF-8 on the fly so Read, Edit and Write handle them safely",
+  "author": { "name": "Quentin" }
+}
