@@ -68,4 +68,4 @@ The first load with `--plugin-dir` generates `.claude-plugin/types/` (types for 
 
 ## Version note
 
-Version 0.3.0: `Read` hook (`hooks/read.ts`, seven tests; lines without a trailing `\r`, like `Read`) added to Quentin's mod, who remains its author. The rest of the code is unchanged. In __REPO__, this mod pairs with the ISO-8859-1 guard hooks (`hooks/iso-guards/`, published separately), which cover new files (ignored by the mod), U+FFFD in the written text, and writes made through Bash.
+Version 0.3.0: `Read` hook (`hooks/read.ts`, seven tests; lines without a trailing `\r`, like `Read`) added to Quentin's mod, who remains its author. The rest of the code is unchanged. In claude-shelf, this mod pairs with the ISO-8859-1 guard hooks (`hooks/iso-guards/`, published separately), which cover new files (ignored by the mod), U+FFFD in the written text, and writes made through Bash.

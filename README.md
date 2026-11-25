@@ -1,4 +1,4 @@
-# __REPO__
+# claude-shelf
 
 A library of building blocks for [Claude Code](https://claude.com/claude-code): agents,
 skills, rules, output styles and mods. Take the one you need, leave the rest.
@@ -48,10 +48,12 @@ Copy them to `~/.claude/rules/`.
 
 ## Output styles
 
-[`corvus`](output-styles/corvus.md), [`aeon`](output-styles/aeon.md),
-[`assistant`](output-styles/assistant.md), [`honest-friend`](output-styles/honest-friend.md),
-[`senior-dev`](output-styles/senior-dev.md). Copy one to `~/.claude/output-styles/`, then
-select it in the output style setting (`/config`).
+| Style | Persona |
+|---|---|
+| [`corvus`](output-styles/corvus.md) | A world-weary cyberdeck AI riding along with its runner: jabs first, then delivers solid work. For coding sessions. |
+| [`aeon`](output-styles/aeon.md) | A millennia-old ghost in the machine, philosophical and cryptic. For tabletop RPGs, philosophy and off-the-clock talk. |
+
+Copy one to `~/.claude/output-styles/`, then select it in the output style setting (`/config`).
 
 ## Mods
 

@@ -1,7 +1,7 @@
 #!/bin/bash
-# This file is part of __REPO__.
+# This file is part of claude-shelf.
 #
-# __REPO__ - A library of building blocks for Claude Code.
+# claude-shelf - A library of building blocks for Claude Code.
 #
 # @author    Neveu Grégor <contact.neveugregor@proton.me>
 # @copyright 2026 Neveu Grégor
