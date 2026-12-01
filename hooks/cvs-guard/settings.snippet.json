@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(cvs commit *)",
+      "Bash(cvs tag *)",
+      "Bash(cvs checkout *)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash ~/.claude/hooks/cvs_guard.sh"
+          }
+        ]
+      }
+    ]
+  }
+}

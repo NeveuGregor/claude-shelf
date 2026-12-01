@@ -1,0 +1,12 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write",
+        "hooks": [
+          { "type": "command", "command": "bash ~/.claude/hooks/direct_access_guard.sh" }
+        ]
+      }
+    ]
+  }
+}

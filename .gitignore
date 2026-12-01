@@ -1,3 +1,9 @@
 *.bak
 node_modules/
 .claude/settings.local.json
+.claude-accounts/
+.claude-secrets/
+.credentials.json
+*.credentials.json
+.env
+.env.*

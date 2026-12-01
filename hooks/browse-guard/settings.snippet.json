@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|mcp__.*[Bb]rowser.*|mcp__.*playwright.*|mcp__.*puppeteer.*|mcp__.*chrome.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash ~/.claude/hooks/browse_guard.sh"
+          }
+        ]
+      }
+    ]
+  }
+}

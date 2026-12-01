@@ -1,0 +1,47 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(~/.claude-secrets/**)"
+    ],
+    "allow": [
+      "Edit(~/.local/state/claude-canary/**)"
+    ]
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash ~/.claude/hooks/canary_start.sh"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash ~/.claude/hooks/canary_stop.sh",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "PostCompact": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash ~/.claude/hooks/canary_compact.sh",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
